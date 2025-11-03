@@ -1,0 +1,50 @@
+.navbar {
+  font-family: 'Press Start 2P', cursive;
+  background: linear-gradient(180deg, #4da6ff 0%, #007bff 100%);
+  padding: 1.3rem 0;
+  border-bottom: 4px solid #fff;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+  font-size: 1.2rem;
+  color: #ffe100 !important;
+  text-shadow: 3px 3px 0 #000;
+  transition: transform 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-brand img {
+  filter: drop-shadow(2px 2px 0 #000);
+}
+
+.navbar-brand:hover {
+  transform: scale(1.1);
+}
+
+.nav-link {
+  color: #fff !important;
+  font-size: 1rem;
+  text-shadow: 2px 2px 0 #000;
+  transition: all 0.3s ease-in-out;
+  margin: 0 10px;
+  padding: 10px 18px;
+  border-radius: 10px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background-color: rgba(255, 255, 255, 0.25);
+  color: #ffe100 !important;
+  transform: scale(1.1);
+}
+
+.navbar-toggler {
+  border-color: #fff;
+}
+
+.navbar-toggler-icon {
+  filter: brightness(1.3);
+}
+

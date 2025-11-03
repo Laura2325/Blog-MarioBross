@@ -1,0 +1,66 @@
+footer {
+  background: linear-gradient(180deg, #001f3f 0%, #003366 100%);
+  color: #fff;
+  font-family: 'Press Start 2P', cursive;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 2px #000;
+  border-top: 3px solid #f1c40f;
+  padding-top: 80px;
+  padding-bottom: 60px;
+}
+
+footer h5 {
+  color: #f1c40f;
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+footer p,
+footer a {
+  font-size: 0.8rem;
+  color: #fff !important;
+  line-height: 2;
+}
+
+.footer-link {
+  display: inline-block;
+  margin-bottom: 0.6rem;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.footer-link:hover {
+  color: #ffeb3b !important;
+  transform: translateX(5px);
+}
+
+.social-icon {
+  width: 42px;
+  height: 42px;
+  filter: drop-shadow(0 0 5px #000);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.social-icon:hover {
+  transform: scale(1.25);
+  filter: brightness(1.5);
+}
+
+footer hr {
+  border-color: rgba(255, 255, 255, 0.2);
+  margin-top: 3rem;
+  margin-bottom: 2rem;
+}
+
+footer p.text-center {
+  font-size: 0.75rem;
+  color: #ccc;
+  margin-top: 1rem;
+}
+
+/* 🔹 Extra para pantallas grandes */
+@media (min-width: 992px) {
+  footer .container-fluid {
+    padding-left: 6rem;
+    padding-right: 6rem;
+  }
+}

@@ -1,0 +1,101 @@
+body { 
+  font-family: 'Press Start 2P', cursive;
+  color: #222;
+  background: url('../Public/fondo.png') no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* Títulos */
+.titulo-mario {
+  color: #ffffff;
+  font-family: 'Press Start 2P';
+  font-size: 60px;
+  text-shadow:
+    -3px -3px 0 #e60012,
+     3px -3px 0 #e60012,
+    -3px  3px 0 #e60012,
+     3px  3px 0 #e60012,
+     6px  6px 0 #000;
+}
+
+.subtitulo {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 35px;
+  color: #000000;
+  text-shadow: 3px 3px 0 #000000, 5px 5px 8px rgb(255, 255, 255);
+  letter-spacing: 2px;
+  margin-top: 10px;
+}
+
+
+
+/* Cards */
+.card {
+  background-color: rgba(255, 255, 255, 0.95);
+  border: 4px solid #ff0000;
+  border-radius: 18px;
+  overflow: hidden;
+  height: 340px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+.card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 35px rgba(255, 215, 0, 0.9);
+  border-color: #ffd700;
+}
+
+/* Imagen dentro de la card */
+.img-juego {
+  height: 230px;
+  object-fit: cover;
+  border-bottom: 5px solid #ff0000;
+}
+
+/* ----- Título de la card ----- */
+.card-title {
+  font-size: 14px;
+  color: #000;
+  text-shadow: 1px 1px 2px #fff;
+  line-height: 1.5;
+}
+
+/* ----- Efectos adicionales ----- */
+.card-body {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.card:hover .card-title {
+  color: #e60012;
+}
+
+/*  Responsivo  */
+@media (max-width: 992px) {
+  .card {
+    height: 300px;
+  }
+  .img-juego {
+    height: 200px;
+  }
+  .card-title {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 576px) {
+  .titulo-mario {
+    font-size: 20px;
+  }
+  .subtitulo {
+    font-size: 14px;
+  }
+  .card {
+    height: auto;
+  }
+  .img-juego {
+    height: 180px;
+  }
+  .card-title {
+    font-size: 10px;
+  }
+}

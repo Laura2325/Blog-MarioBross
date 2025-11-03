@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contáctanos - Mundo Mario</title>
+
+  <!-- Fuentes y estilos -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles/navbar.css" />
+  <link rel="stylesheet" href="styles/contactanos.css" />
+  <link rel="stylesheet" href="styles/footer.css" />
+</head>
+
+<body class="contacto-body">
+
+  <!-- NAVBAR -->
+  <div id="navbar"></div>
+
+  <!-- SECCIÓN PRINCIPAL -->
+  <main class="container text-center py-5">
+    <h1 class="titulo-principal">📨 ¡Contáctanos jugador!</h1>
+    <p class="subtitulo">¿Tienes dudas, sugerencias o deseas compartir tu mejor partida de Super Mario? 🍄✨</p>
+
+    <div class="info-contacto my-4">
+      <p>📧 <strong>Correo:</strong> contactanos@marioblog.com</p>
+      <p>📞 <strong>Teléfono:</strong> +57 314 292 0084</p>
+    </div> 
+
+    <h2 class="titulo-secundario">🎮 ¡Envíanos tu mensaje!</h2>
+
+    <form id="formularioContacto" class="mario-form mx-auto">
+      <label for="nombre">👤 Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required />
+
+      <label for="email">📩 Correo electrónico:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="mensaje">📝 Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+      <button type="submit">🚀 Enviar mensaje</button>
+    </form>
+  </main>
+
+  <!--  MENSAJE DE ÉXITO -->
+  <div id="popupExito" class="popup">
+    <div class="popup-content">
+      <h3>✨ ¡Mensaje enviado con éxito, jugador! 🌟</h3>
+      <p>Tu aventura continúa en el Reino Champiñón 🍄</p>
+      <button id="cerrarPopup">OK</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div id="footer"></div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/contacto.js"></script>
+</body>
+</html>
